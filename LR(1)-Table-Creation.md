@@ -1,4 +1,4 @@
-## LR(0) Automaton
+# LR(0) Automaton
 
 After parsing the Kanonic file, the Kanonic tool creates an LR(0) automaton using the collected tokens and rules.
 According to the "Introduction to Compilers and Language Design" by Douglas Thain:
@@ -22,11 +22,11 @@ To create the LR(0) automaton, the following approach is taken:
 >
 > **Introduction to Compilers and Language Design**, *Douglas Thain*
 
-## LR(0) to LR(1)
+# LR(0) to LR(1)
 
 During generation, the states of the machine are merged to create the LR(1) automaton.
 
-## LR(1) Parse Table
+# LR(1) Parse Table
 
 Given the LR(1) automaton, the Kanonic tool creates an LR(1) Parse Table using the following algorithm:
 

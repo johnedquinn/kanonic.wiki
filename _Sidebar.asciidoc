@@ -1,8 +1,8 @@
-= Documentation
+== Documentation
 
 === https://github.com/johnedquinn/kanonic/wiki/Home[Home]
 === https://github.com/johnedquinn/kanonic/wiki/Kanonic-Grammar[Kanonic Grammar]
 
-= Internal Documentation
+== Internal Documentation
 === https://github.com/johnedquinn/kanonic/wiki/Project-Structure[Project Structure]
 === https://github.com/johnedquinn/kanonic/wiki/LR(1)-Table-Creation[LR(1) Table]

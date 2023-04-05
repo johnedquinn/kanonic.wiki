@@ -34,7 +34,7 @@ atomic
   ;
 ```
 
-## Parser Configuration
+# Parser Configuration
 
 Each Kanonic file (`*.knc`) contains a configuration object named `kanonic`. See the below
 allowable attributes:
@@ -43,11 +43,11 @@ allowable attributes:
 - `root`: the root rule to use when parsing
 - `package`: the package where the generated code will be placed
 
-## Tokens
+# Tokens
 
 Each token name has the syntax of "[A-Z][A-Z_]+". Its values are regular expressions in the form of strings.
 
-## Rules
+# Rules
 
 Each top-level rule holds named variants of that rule. For example:
 ```knc

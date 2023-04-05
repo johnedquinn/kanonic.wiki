@@ -1,14 +1,10 @@
-# Kanonic
+# Kanonic Overview
 
-Welcome to the Kanonic documentation!
+Kanonic is a fast LR(1) parser generator operating on the JVM.
 
-# Overview
-
-This project is an implementation of the [PartiQL Specification](https://partiql.org/assets/PartiQL-Specification.pdf).
-PartiQL is based on SQL-92 and has added support for working with schemaless hierarchical data. PartiQL’s extensions to
-SQL are easy to understand, treat nested data as first class citizens and compose seamlessly with each other and SQL.
-
-You can find more information on [our website](https://partiql.org)!
+While Java is understood to be the language of the software industry, there hasn't been an adequate parser generator
+operating on the JVM that accomplishes one of the main pre-requisites for companies: speed. This project aims to tackle
+this problem by leveraging the speed and expressiveness of LR(1) grammars.
 
 # Contributing
 

@@ -1,6 +1,6 @@
 # Documentation
-* ### [Home][home]
-* ### [Kanonic Grammar][grammar]
+* **[Home][home]**
+* **[Kanonic Grammar][grammar]**
 
 # Internal Documentation
 * [LR(1) Table][lr1]

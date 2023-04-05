@@ -1,5 +1,5 @@
 # Documentation
-* **[Home][home]**
+* #### [Home][home]
 * **[Kanonic Grammar][grammar]**
 
 # Internal Documentation

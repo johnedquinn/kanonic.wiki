@@ -2,6 +2,7 @@
 
 === https://github.com/johnedquinn/kanonic/wiki/Home[Home]
 === https://github.com/johnedquinn/kanonic/wiki/Kanonic-Grammar[Kanonic Grammar]
+== https://github.com/johnedquinn/kanonic/wiki/Feature:-Aliases[Feature: Aliases]
 
 == Internal Documentation
 === https://github.com/johnedquinn/kanonic/wiki/Project-Structure[Project Structure]

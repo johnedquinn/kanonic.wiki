@@ -1,6 +1,10 @@
-== Documentation
+== Overview
 
 === https://github.com/johnedquinn/kanonic/wiki/Home[Home]
+=== https://github.com/johnedquinn/kanonic/wiki/Home[Why Parser Generators?]
+
+== Documentation
+
 === https://github.com/johnedquinn/kanonic/wiki/Kanonic-Grammar[Kanonic Grammar]
 == https://github.com/johnedquinn/kanonic/wiki/Feature:-Aliases[Feature: Aliases]
 

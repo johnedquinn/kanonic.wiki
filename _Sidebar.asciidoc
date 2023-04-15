@@ -1,7 +1,7 @@
 == Overview
 
 === https://github.com/johnedquinn/kanonic/wiki/Home[Home]
-=== https://github.com/johnedquinn/kanonic/wiki/Home[Why Parser Generators?]
+=== https://github.com/johnedquinn/kanonic/wiki/Why-Parser-Generators%3F[Why Parser Generators?]
 
 == Documentation
 

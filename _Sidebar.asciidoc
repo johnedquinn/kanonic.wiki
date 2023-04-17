@@ -8,6 +8,10 @@
 - https://github.com/johnedquinn/kanonic/wiki/Kanonic-Grammar[Kanonic Grammar]
 - https://github.com/johnedquinn/kanonic/wiki/Feature:-Aliases[Feature: Aliases]
 
+=== Tutorials
+
+- https://github.com/johnedquinn/kanonic/wiki/Calculator-Interpreter[Simple Calculator]
+
 === Internal Documentation
 - https://github.com/johnedquinn/kanonic/wiki/Project-Structure[Project Structure]
 - https://github.com/johnedquinn/kanonic/wiki/LR(1)-Table-Creation[LR(1) Table]

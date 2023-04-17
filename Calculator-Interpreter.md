@@ -74,4 +74,7 @@ Now that we have all of the generated code, all we need to do to convert equatio
 
 ```kotlin
 val parser = KanonicParser.Builder.standard().withSpecification(CalculatorSpecification).build()
+val ast = parser.parse("1 + 2^3 / 4 - 2 * 7")
 ```
+
+## Calculator Interpreter

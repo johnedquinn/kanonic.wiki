@@ -77,4 +77,43 @@ val parser = KanonicParser.Builder.standard().withSpecification(CalculatorSpecif
 val ast = parser.parse("1 + 2^3 / 4 - 2 * 7")
 ```
 
+## Calculator Parser
+
+Now that we have all of the generated code, all we need to do to convert equations into ASTs is to instantiate and use the `KanonicParser`:
+
+```kotlin
+val parser = KanonicParser.Builder.standard().withSpecification(CalculatorSpecification).build()
+val ast = parser.parse("1 + 2^3 / 4 - 2 * 7")
+```
+
 ## Calculator Interpreter
+
+Now, what do we do with this AST? Well, since we are creating an interpreter, we just need to visit the tree and accumulate our result!
+
+Using the generated `CalculatorBaseVisitor`, we can override some visits:
+
+```kotlin
+/**
+ * When we parse a terminal, or token, we attempt to grab the integer
+ * from the string.
+ */
+override fun visitTerminal(node: TerminalNode, ctx: Unit): Int {
+    return when (val int = node.token.content.toIntOrNull()) {
+        null -> 0
+        else -> int
+    }
+}
+
+override fun visitExprDiv(node: CalculatorNode.MathOpNode.ExprDivNode, ctx: Unit): Int {
+    val op = when (node.op().type) {
+        5 -> { a: Int, b: Int -> a * b }
+        6 -> { a: Int, b: Int -> a / b }
+        else -> error("Didn't understand op type: ${node.op().type}")
+    }
+    val lhs = visitMathOp(node.lhs(), ctx)
+    val rhs = visitMathOpSecond(node.rhs(), ctx)
+    return op(lhs, rhs)
+}
+```
+
+Now, we can traverse the AST and calculate the result of equations!
